@@ -60,4 +60,8 @@ Once the server starts, open the local URL shown in the terminal.
 
 http://localhost:5173
 
+Author:
+
+Made by Shaurya Parmar ☕
+
 
