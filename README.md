@@ -46,13 +46,20 @@ This project was built using React and the REST Countries API.
 6. Open the terminal in Visual Studio Code.
 7. Install the project dependencies:
 
+### 📦 Install Dependencies
+
+Run the following command to install all required packages and create the `node_modules` folder:
+
 npm install
 
-Start the development server:
+🚀 Start the Development Server
 
-npm run dev
+Run: npm run dev
 
-Open the local URL shown in the terminal, usually:
+🌐 Open the App
+
+Once the server starts, open the local URL shown in the terminal.
 
 http://localhost:5173
+
 
