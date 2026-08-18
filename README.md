@@ -22,15 +22,13 @@ This project was built using React and the REST Countries API.
 ## 🛠️ Technologies Used
 
 - ⚛️ React
-- ⚡ Vite
 - 🟨 JavaScript
+- 💾 Local Storage
 - 🎨 Tailwind CSS
 - 🌼 DaisyUI
-- 🔗 React Router
-- 🌐 Axios
+- ⚡ Vite
 - 🗺️ REST Countries API
-- 💾 Local Storage
-- 🏳️ FlagCDN
+- 🌐 Axios
 
 ---
 
