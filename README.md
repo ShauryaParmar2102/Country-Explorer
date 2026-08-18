@@ -62,6 +62,8 @@ http://localhost:5173
 
 Author:
 
+--
+
 Made by Shaurya Parmar ☕
 
 
